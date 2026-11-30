@@ -20,8 +20,12 @@ version 2.94
 	Georgi Steffenhagen (ServerTec IT Engineering) for this one.
 
 	Fix possible DNSSEC bypass in prove_non_existence_nsec()
-        Thanks to 전승훈 <snowjeon2@cau.ac.kr> for finding this bug, it's
+        Thanks to 전승훈 Seunghoon Jeon for finding this bug, it's
         a repeat of the problems seen in CVE-2026-4891.
+
+	Fix OOB read in find SOA - attacker-controlled minTTL
+	Thanks to 전승훈 Seunghoon Jeon for finding this bug, it's
+        another repeat of the problems seen in CVE-2026-4891.
     
 
 version 2.93
